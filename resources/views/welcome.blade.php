@@ -132,12 +132,12 @@
             <div class="dias-grid">
                 <div class="dia-card">
                     <h3>LUNES</h3>
-                    <p class="hora">19:00 - 20:30</p>
+                    <p class="hora">19:00 - 21:00</p>
                     <p class="lugar"><i class="fa-solid fa-location-dot"></i> Polideportivo Municipal Antonio Cruz Sánchez</p>
-                    <p class="campo-destacado">CAMPO F4</p>
+                    <p class="campo-destacado">CAMPO F2</p>
                 </div>
                 <div class="dia-card">
-                    <h3>MIÉRCOLES</h3>
+                    <h3>JUEVES</h3>
                     <p class="hora">19:00 - 21:00</p>
                     <p class="lugar"><i class="fa-solid fa-location-dot"></i> Polideportivo Municipal Antonio Cruz Sánchez</p>
                     <p class="campo-destacado">CAMPO F5</p>
