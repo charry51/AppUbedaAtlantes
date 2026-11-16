@@ -70,17 +70,17 @@ Route::get('/login', [AuthController::class , 'showLogin'])->name('login');
 Route::post('/login', [AuthController::class , 'login']);
 Route::post('/logout', [AuthController::class , 'logout'])->name('logout');
 
-// --- ZONA PRIVADA (EL VESTUARIO) ---
-Route::middleware('auth')->group(function () {
-    Route::get('/admin', [AdminController::class , 'index'])->name('admin.dashboard');
-    Route::post('/admin/partido', [AdminController::class , 'guardarPartido'])->name('admin.partido.store');
-    Route::post('/admin/blog/store', [AdminController::class , 'guardarPost'])->name('admin.post.store');
-    Route::post('/admin/fotos/store', [AdminController::class , 'guardarFotos'])->name('admin.photo.store');
-    Route::delete('/admin/recluta/{id}', [AdminController::class , 'eliminarRecluta'])->name('admin.recluta.delete');
-    Route::post('/admin/patrocinadores/store', [AdminController::class , 'guardarPatrocinador'])->name('admin.sponsor.store');
-    Route::delete('/admin/partidos/{id}', [AdminController::class, 'eliminarPartido'])->name('admin.partido.delete');
-    Route::delete('/admin/posts/{id}', [AdminController::class, 'eliminarPost'])->name('admin.post.delete');
-    Route::delete('/admin/sponsors/{id}', [AdminController::class, 'eliminarSponsor'])->name('admin.sponsor.delete');
+// --- ZONA PRIVADA LEGACY (RESPALDO EL VESTUARIO) ---
+Route::middleware('auth')->prefix('admin/legacy')->group(function () {
+    Route::get('/', [AdminController::class , 'index'])->name('admin.dashboard');
+    Route::post('/partido', [AdminController::class , 'guardarPartido'])->name('admin.partido.store');
+    Route::post('/blog/store', [AdminController::class , 'guardarPost'])->name('admin.post.store');
+    Route::post('/fotos/store', [AdminController::class , 'guardarFotos'])->name('admin.photo.store');
+    Route::delete('/recluta/{id}', [AdminController::class , 'eliminarRecluta'])->name('admin.recluta.delete');
+    Route::post('/patrocinadores/store', [AdminController::class , 'guardarPatrocinador'])->name('admin.sponsor.store');
+    Route::delete('/partidos/{id}', [AdminController::class, 'eliminarPartido'])->name('admin.partido.delete');
+    Route::delete('/posts/{id}', [AdminController::class, 'eliminarPost'])->name('admin.post.delete');
+    Route::delete('/sponsors/{id}', [AdminController::class, 'eliminarSponsor'])->name('admin.sponsor.delete');
 });
 
 // Túnel de emergencia para ver las fotos si el storage:link falla en Mac
