@@ -35,4 +35,15 @@ return [
         ],
     ],
 
+    // ── Telegram Bot para notificaciones de reclutas ──
+    'telegram' => [
+        'bot_token' => env('TELEGRAM_BOT_TOKEN'),
+        'chat_id'   => env('TELEGRAM_CHAT_ID'),
+    ],
+
+    // ── Email de administrador para notificaciones de respaldo ──
+    'admin' => [
+        'notification_email' => env('ADMIN_NOTIFICATION_EMAIL', env('MAIL_FROM_ADDRESS')),
+    ],
+
 ];

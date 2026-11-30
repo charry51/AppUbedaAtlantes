@@ -20,7 +20,7 @@
         <h1>POLÍTICA DE PRIVACIDAD</h1>
 
         <h2>1. Responsable del Tratamiento</h2>
-        <p>El responsable del tratamiento de los datos recabados en este sitio web es el <strong>Club de Rugby Úbeda Atlantes</strong>, con correo electrónico de contacto: info@rugbyubedaatlantes.es.</p>
+        <p>El responsable del tratamiento de los datos recabados en este sitio web es el <strong>Club de Rugby Úbeda Atlantes</strong>, con correo electrónico de contacto: info@ubedarugbyatlantes.com.</p>
 
         <h2>2. Finalidad de los datos</h2>
         <p>Los datos personales recogidos a través del formulario de "Únete al Equipo" (nombre, teléfono, edad y experiencia) serán utilizados exclusivamente con la finalidad de gestionar la captación de nuevos jugadores y ponernos en contacto con usted vía WhatsApp o llamada telefónica.</p>

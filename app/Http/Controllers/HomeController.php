@@ -28,7 +28,12 @@ class HomeController extends Controller
                 ->get();
         }
 
-        return view('welcome', compact('nextGame', 'upcomingGames'));
+        // Último partido jugado por si no hay próximo partido en calendario
+        $lastGame = !$nextGame
+            ? Game::where('fecha', '<', now())->orderByDesc('fecha')->first()
+            : null;
+
+        return view('welcome', compact('nextGame', 'upcomingGames', 'lastGame'));
     }
 
     public function galeria(\Illuminate\Http\Request $request)
